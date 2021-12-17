@@ -1,4 +1,3 @@
-## Controls:
 |Key     |Info                                         |
 |:------:|:--------------------------------------------|
 |arrows  |*movement of player, start game*             |
