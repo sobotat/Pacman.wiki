@@ -1,7 +1,7 @@
-## How to install and run
+## [How to install and run](https://github.com/sobotat/Pacman/wiki/How-to-install-and-run)
 
-## Controls
+## [Controls](https://github.com/sobotat/Pacman/wiki/Controls)
 
-## Arguments
+## [Arguments](https://github.com/sobotat/Pacman/wiki/Arguments)
 
-## Map editing
+## [Map editing](https://github.com/sobotat/Pacman/wiki/Map-editing)
