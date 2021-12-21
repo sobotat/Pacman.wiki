@@ -1,8 +1,19 @@
 
 ### How to run on Linux
 
-1. Install SDL libs:
+1. Use install script
+    ```bash
+    $ ./install.sh
+    ```
+2. Run it
+   ```bash
+   $ cd build
+   $ ./pacman
+   ```
+<details>
+<summary>Manualy</summary>
 
+1. Install SDL libs:
     - Debian, Ubuntu:
         ```bash
         $ sudo apt install libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev
@@ -16,6 +27,7 @@
     ```bash
     $ ./pacman
     ```
+</details>
 
 ### How to run on Windows 11
 
